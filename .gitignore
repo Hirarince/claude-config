@@ -1,0 +1,10 @@
+# 認証情報・環境固有の設定は絶対にコミットしない
+.credentials.json
+*.local.json
+settings.local.json
+.claude.json
+
+# エディタ・OS
+.DS_Store
+*.swp
+*~
